@@ -67,7 +67,7 @@ Manual joint control utility for calibration. Prompts for a joint (0-3) and an a
 5. Upload `opencan.ino`, open the serial monitor at 9600 baud, and send `0` to start the sequence
 ## Joint pulse ranges
  
-Calibrated for this specific build. Re-tune with `sketch_apr29a.ino` if you rebuild or swap servos.
+Calibrated for this specific build. Re-tune with `singlejoint.ino` if you rebuild or swap servos.
  
 | Joint | Channel | Min pulse | Max pulse | Notes |
 |-------|---------|-----------|-----------|-------|
