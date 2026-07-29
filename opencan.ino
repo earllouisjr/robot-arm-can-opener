@@ -85,7 +85,7 @@ void loop() {
     setServoAngle(0, 90, min0, max0);
     delay(1000);
       
-    // Hooking Sequence
+    // Approach + Hooking Sequence
     setServoAngle(1, 92, min1, max1);
     delay(500);
     setServoAngle(3, 28, min3, max3);
@@ -200,7 +200,7 @@ void loop() {
       delay(50);
     }
 
-    // Back to Initial Position
+    // Return Sequence - Back to Initial Position
     setServoAngle(1, 90, min1, max1);
     delay(10);
     setServoAngle(2, 180, min2, max2);
