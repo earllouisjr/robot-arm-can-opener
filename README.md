@@ -10,15 +10,19 @@ The arm has four joints (base, shoulder, elbow, wrist), each driven by an MG996R
 The main sequence (`opencan.ino`) runs in four phases:
  
 **Approach and hook**
+
 The arm drops the wrist into position over the tab, then closes the shoulder, elbow, and wrist together in a coordinated loop to slide the hook under the pull-tab.
  
 **Open**
+
 Once hooked, the shoulder lifts and the wrist rotates upward to pry the tab open. A second coordinated joint loop pulls the tab through its full range.
  
 **Unhook**
+
 After the tab is fully opened, the wrist and elbow back off together in small increments to release the hook without dragging on the tab.
  
 **Return**
+
 The arm returns to its initial pose, ready for the next run.
  
 A photoresistor and LED are wired in as ambient light feedback, printing the reading over serial and toggling the LED based on a threshold.
